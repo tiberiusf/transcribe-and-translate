@@ -17,6 +17,12 @@ venv/
 *.mp4
 *.avi
 *.mov
+*.webm
+*.ogv
+
+# Local test harness (test videos and the script that runs them)
+test_videos/
+run_test_videos.sh
 
 # macOS
 .DS_Store
