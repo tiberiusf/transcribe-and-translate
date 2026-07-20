@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Generated output (video-specific, not part of the tool itself)
+*.srt
+*.checkpoint.json
+*.translate_checkpoint.json
+
+# Media (large, personal, and often copyrighted -- don't commit source videos)
+*.mkv
+*.mp4
+*.avi
+*.mov
+
+# macOS
+.DS_Store
